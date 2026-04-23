@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lettre de Motivation - Ilyass Daanouni</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @page {
+            size: A4;
+            margin: 20mm;
+        }
+
+        @media print {
+            body {
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+    <div class="w-[210mm] min-h-[297mm] mx-auto bg-white shadow-sm px-12 py-10 text-sm relative">
+
+        <!-- HEADER -->
+        <header class="mb-10">
+            <div class="flex justify-between items-start">
+                <div class="text-gray-800">
+                    <h1 class="text-2xl font-bold mb-1">Ilyass Daanouni</h1>
+                    <p class="text-sm font-semibold mb-2">Technicien spécialisé en Génie Civil</p>
+                    <p class="text-xs text-gray-600">
+                        📞 +212 7 17 04 69 42<br>
+                        ✉️ ilyassdaanouni35@gmail.com<br>
+                        🔗 <a href="https://www.linkedin.com/in/ilyass-daanouni-2a0831361/"
+                            class="text-blue-600 no-underline">LinkedIn</a>
+                    </p>
+                </div>
+                <div class="text-right text-gray-800 mt-8">
+                    <p class="font-bold text-gray-800">ESCT</p>
+                    <p class="text-gray-800"></p>
+                    <p class="text-gray-800">Illkirch-Graffenstaden, Grand Est, France</p>
+                </div>
+            </div>
+            <div class="mt-8 text-right text-gray-600 text-xs">
+                <p>Fait à <span class="text-gray-800">Meknès</span>, le <span id="date"></span></p>
+            </div>
+        </header>
+
+        <!-- OBJET -->
+        <div class="mb-8 font-bold text-gray-800 border-b border-gray-200 pb-2">    
+            <p>Objet : Candidature au poste de Technicien en Génie Civil</p>
+        </div>
+
+        <!-- CORPS DE LA LETTRE -->
+        <div class="text-gray-800 leading-relaxed space-y-5 text-justify">
+            <p>Madame, Monsieur,</p>
+
+            <p>
+                Actuellement en fin de formation de Technicien Spécialisé en Génie Civil au sein du CFMBTP de Meknès, je
+                suis à la recherche d'une opportunité pour mettre en pratique mes compétences et contribuer activement à
+                vos projets de construction. C'est avec un vif intérêt que je vous soumets ma candidature pour intégrer
+                votre équipe.
+            </p>
+
+            <p>
+                Au cours de mon parcours, j'ai eu l'occasion de réaliser plusieurs expériences professionnelles
+                significatives, notamment chez NEW FRONT SARL et sur des projets à Imilchil. Ces stages m'ont permis de
+                consolider mes connaissances techniques sur le terrain. J'y ai développé une réelle expertise dans le
+                suivi de chantier, la réalisation des métrés, l'estimation des quantités, ainsi que dans le contrôle
+                rigoureux de la qualité des matériaux et des travaux.
+            </p>
+
+            <p>
+                Maîtrisant les outils informatiques indispensables à notre secteur tels qu'AutoCAD et MS Project, je
+                suis également parfaitement à l'aise avec la lecture et l'interprétation de plans techniques. Rigoureux,
+                doté d'un bon esprit d'équipe et d'une grande capacité d'adaptation, je suis prêt à m'investir
+                pleinement dans la supervision des chantiers et la gestion des travaux, tout en veillant scrupuleusement
+                au respect des normes de sécurité et d'environnement.
+            </p>
+
+            <p>
+                Intégrer votre entreprise représente pour moi une réelle opportunité d'évoluer dans un environnement
+                stimulant aux côtés de professionnels expérimentés. Je suis convaincu que mon sérieux, ma volonté
+                d'apprendre et ma passion pour le domaine du BTP seront des atouts pour la réussite de vos opérations.
+            </p>
+
+            <p>
+                Je me tiens à votre entière disposition pour un entretien afin de vous détailler de vive voix mes
+                motivations et mon parcours.
+            </p>
+
+            <p>
+                Dans l'attente de votre retour, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations
+                distinguées.
+            </p>
+        </div>
+
+        <!-- SIGNATURE -->
+        <div class="mt-12 text-right text-gray-800 font-semibold">
+            <p>Ilyass Daanouni</p>
+            <div class="h-16"></div>
+        </div>
+
+    </div>
+
+    <script>
+        const dateOptions = { year: 'numeric', month: 'long', day: 'numeric' };
+        document.getElementById('date').textContent = new Date().toLocaleDateString('fr-FR', dateOptions);
+    </script>
+</body>
+
+</html>
